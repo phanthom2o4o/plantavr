@@ -1,0 +1,38 @@
+name: Deploy PlantaVR site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode images
+        run: |
+          mkdir -p _site/img
+          cp index.html styles.css _site/
+          base64 -d og.jpg.b64 > _site/og.jpg
+          for f in img/*.png.b64; do
+            base64 -d "$f" > "_site/${f%.b64}"
+          done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
