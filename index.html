@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlantaVR — modelos do SketchUp no Meta Quest 3 e 3S</title>
+  <meta name="description" content="PlantaVR abre modelos do SketchUp exportados em GLB no Meta Quest 3 e no Quest 3S. Interface em português, modo escala real, calibração de altura e escadas.">
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="PlantaVR">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#topo">
+        <img src="img/icon.png" alt="Ícone do PlantaVR">
+        PlantaVR
+      </a>
+      <nav>
+        <a href="#o-que-e">O que é</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#converter">Converter SKP</a>
+        <a href="#baixar">Baixar conversores</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-card">
+          <img class="banner" src="img/hero.png" alt="Capa do PlantaVR com o ícone da casa e do headset">
+          <div class="hero-copy">
+            <p class="kicker">Meta Quest 3 e Quest 3S</p>
+            <h1>Veja a planta em tamanho real.</h1>
+            <p class="lead">O PlantaVR abre modelos do SketchUp exportados em GLB. A interface está em português do Brasil. Dá para olhar o modelo na mesa, entrar em escala real, calibrar a altura e subir escadas.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#converter">Como converter o SKP</a>
+              <a class="btn btn-ghost" href="#baixar">Baixar os conversores</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="o-que-e">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">O aplicativo</p>
+          <h2>O que é o PlantaVR</h2>
+          <p class="lead">É um app para Meta Quest 3 e Quest 3S. Ele abre arquivos GLB gerados a partir de modelos do SketchUp. No headset, a lista mostra arquivos <span class="path">.glb</span>, com recentes e o que já está na pasta.</p>
+        </div>
+        <div class="covers">
+          <figure class="cover">
+            <img src="img/cover-landscape.png" alt="Capa horizontal do PlantaVR">
+            <figcaption>Capa horizontal</figcaption>
+          </figure>
+          <figure class="cover">
+            <img src="img/cover-square.png" alt="Capa quadrada do PlantaVR">
+            <figcaption>Capa quadrada</figcaption>
+          </figure>
+          <figure class="cover">
+            <img src="img/cover-portrait.png" alt="Capa vertical do PlantaVR">
+            <figcaption>Capa vertical</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">No headset</p>
+          <h2>O que o PlantaVR faz</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Escala real e mesa</h3>
+            <p>O modo de vista alterna entre Mesa e Escala real (1:1). Em escala real, pisos e escadas sustentam o passo, e o analógico esquerdo anda e sobe escadas.</p>
+          </article>
+          <article class="card">
+            <h3>Calibração de altura</h3>
+            <p>A altura aparece em metros. Os botões −5 cm, Calibrar, Real e +5 cm ajustam o valor. No modo escala real, o clique do analógico direito calibra os olhos em 1,65 m.</p>
+          </article>
+          <article class="card">
+            <h3>Escadas e andares</h3>
+            <p>Além de subir escadas andando, a lista tem Subir e Descer. O analógico, o arrastar ou esses botões percorrem a lista de modelos.</p>
+          </article>
+          <article class="card">
+            <h3>Ambiente</h3>
+            <p>Dá para usar Passthrough ou Sala virtual. Também há Teleporte, Movimento suave, Giro suave ou Giro em passos (15°, 30° e 45°) e Vinheta.</p>
+          </article>
+          <article class="card">
+            <h3>Abrir o modelo</h3>
+            <p>O app procura GLBs em <span class="path">/sdcard/Android/data/com.plantavr.app/files/models</span>, em Download e em <span class="path">/sdcard/PlantaVR</span>. Também baixa um <span class="path">.glb</span> ou um link do Drive.</p>
+          </article>
+          <article class="card">
+            <h3>Ajustes da vista</h3>
+            <p>A tela traz Recentear, Redefinir modelo, Corrigir polegadas e os painéis Desempenho, Colisão e Texturas. Fechar, Abrir e Atualizar ficam na base da lista.</p>
+          </article>
+        </div>
+
+        <div class="shots" style="margin-top: 22px;">
+          <figure class="shot wide">
+            <img src="img/screenshot-1.png" alt="Menu do PlantaVR em modo Mesa, com lista de modelos GLB">
+            <figcaption>Menu em português: modo Mesa, lista de GLBs, altura e download.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-2.png" alt="Casa de exemplo sobre a mesa no PlantaVR">
+            <figcaption>Modelo sobre a mesa.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-5.png" alt="Vista externa da casa de exemplo no PlantaVR">
+            <figcaption>Vista externa do modelo.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-3.png" alt="Interior da casa no PlantaVR, com porta e janela">
+            <figcaption>Interior do modelo.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-4.png" alt="Menu do PlantaVR em modo escala real, dentro da casa">
+            <figcaption>Modo escala real: pisos e escadas sustentam o passo; calibração de altura.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="converter">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Do SketchUp para o Quest</p>
+          <h2>Converter SKP em GLB</h2>
+          <p class="lead">O PlantaVR abre GLB. Os conversores abaixo transformam o arquivo <span class="path">.skp</span> do SketchUp em <span class="path">.glb</span>. Há uma versão para Mac e outra para Windows.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card" id="mac">
+            <h3>Conversor PlantaVR para Mac</h3>
+            <div class="download-row">
+              <a class="btn btn-primary" href="https://drive.google.com/file/d/1ZfnGV8GKgUU2kEez6b1wwwUQVCbwt1o4/view?usp=sharing">Baixar para Mac</a>
+            </div>
+            <ol class="steps">
+              <li>Baixe o arquivo <span class="path">Conversor PlantaVR.dmg</span> e abra a imagem de disco.</li>
+              <li>Arraste <span class="path">Conversor PlantaVR.app</span> para o atalho Aplicativos.</li>
+              <li>Abra o Conversor PlantaVR. A janela pede um arquivo <span class="path">.skp</span>.</li>
+              <li>Arraste o <span class="path">.skp</span> para a janela, clique em “Escolher arquivo .skp...” ou use o menu “Abrir arquivo .skp...”.</li>
+              <li>A conversão começa em seguida. As opções “Otimizar para o Quest (texturas 1024px e malha leve)” e “Enviar automaticamente para o Quest via USB” já vêm na tela.</li>
+              <li>O GLB fica em <span class="path">Documentos/SketchUpQuest</span>. O botão “Abrir pasta dos GLBs” abre essa pasta.</li>
+            </ol>
+            <p class="note">O envio por USB desta versão para Mac grava o GLB em <span class="path">/sdcard/Android/data/com.sketchupquest.viewer/files/models</span>. O PlantaVR procura modelos na pasta do próprio app, em Download e em <span class="path">/sdcard/PlantaVR</span>. Se o arquivo não aparecer na lista, copie o GLB de Documentos/SketchUpQuest para uma dessas pastas, ou baixe-o no headset pelo link.</p>
+            <p class="note">O app do Mac é para macOS 12 ou mais recente e foi gerado para Apple Silicon (arm64). Se faltar o ambiente Python, a janela informa que o ambiente não foi encontrado. O DMG traz só o aplicativo.</p>
+          </article>
+
+          <article class="card" id="windows">
+            <h3>Conversor PlantaVR para Windows</h3>
+            <div class="download-row">
+              <a class="btn btn-primary" href="https://drive.google.com/file/d/1rheKqb7XdHB1tKlcZ56hjBaBcJNHwkM1/view?usp=sharing">Baixar para Windows</a>
+            </div>
+            <ol class="steps">
+              <li>Baixe <span class="path">Conversor-PlantaVR-Windows-v1.0.0.zip</span>. Clique com o botão direito, escolha “Extrair tudo...” e extraia a pasta. Não abra o programa de dentro do ZIP.</li>
+              <li>Abra a pasta “Conversor PlantaVR” e dê dois cliques em “Conversor PlantaVR.exe”. Funciona no Windows 10 e no Windows 11, 64 bits. Não precisa instalar Python, Node.js nem ADB.</li>
+              <li>Na primeira vez, o SmartScreen do Windows pode mostrar “O Windows protegeu o computador”. Clique em “Mais informações” e depois em “Executar assim mesmo”.</li>
+              <li>Arraste um <span class="path">.skp</span> para a janela, clique em “Escolher arquivo .skp...” ou arraste o arquivo sobre o ícone do programa. A conversão começa sozinha.</li>
+              <li>O GLB fica em <span class="path">Documentos\SketchUpQuest</span>. “Abrir pasta de saída” abre essa pasta. Modelos grandes podem levar alguns minutos.</li>
+              <li>As opções “Otimizar para o Quest (texturas 1024px e malha leve)” e “Enviar automaticamente para o Quest via USB” já vêm marcadas. “Enviar último GLB para o Quest” reenvia o último arquivo gerado.</li>
+            </ol>
+            <p>Para enviar pelo cabo: ative o modo de desenvolvedor no Quest, conecte um cabo USB de dados, aceite “Permitir depuração USB?” no óculos e clique em “Testar conexão com o Quest”. O conversor envia o GLB para <span class="path">/sdcard/Android/data/com.plantavr.app/files/models/</span>. Depois abra o PlantaVR e escolha o modelo na lista.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="baixar">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Downloads</p>
+          <h2>Conversores</h2>
+          <p class="lead">Os dois links abaixo abrem o arquivo no Google Drive.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Mac</h3>
+            <p>Imagem de disco do Conversor PlantaVR.</p>
+            <div class="download-row">
+              <a class="btn btn-primary" href="https://drive.google.com/file/d/1ZfnGV8GKgUU2kEez6b1wwwUQVCbwt1o4/view?usp=sharing">Baixar para Mac</a>
+            </div>
+            <p><a href="https://drive.google.com/file/d/1ZfnGV8GKgUU2kEez6b1wwwUQVCbwt1o4/view?usp=sharing">https://drive.google.com/file/d/1ZfnGV8GKgUU2kEez6b1wwwUQVCbwt1o4/view?usp=sharing</a></p>
+          </article>
+          <article class="card">
+            <h3>Windows</h3>
+            <p>Pacote ZIP do Conversor PlantaVR, versão 1.0.0.</p>
+            <div class="download-row">
+              <a class="btn btn-primary" href="https://drive.google.com/file/d/1rheKqb7XdHB1tKlcZ56hjBaBcJNHwkM1/view?usp=sharing">Baixar para Windows</a>
+            </div>
+            <p><a href="https://drive.google.com/file/d/1rheKqb7XdHB1tKlcZ56hjBaBcJNHwkM1/view?usp=sharing">https://drive.google.com/file/d/1rheKqb7XdHB1tKlcZ56hjBaBcJNHwkM1/view?usp=sharing</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      PlantaVR · Meta Quest 3 e Quest 3S · interface em português do Brasil
+    </div>
+  </footer>
+</body>
+</html>
